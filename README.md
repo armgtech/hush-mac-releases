@@ -2,14 +2,13 @@
 
 Hush reduces the background noise from your microphone while you talk. Use it with Zoom, Google Meet, Microsoft Teams, Discord and other apps that let you choose a microphone.
 
-> **This is a test version.** It is not signed by Apple yet, so your Mac shows a warning the first time you open it. The steps below show what to do.
-
 ## Download
 
 **[Download the latest version](https://github.com/armgtech/hush-mac-releases/releases/latest)**. Under **Assets**, click the file that ends in `.dmg`.
 
 - **Needs:** a Mac with an M1 chip or newer, and macOS 15 or newer. Intel Macs are not supported.
 - Free for 60 minutes every day. No card needed.
+- Apple has not signed this app yet, so your Mac shows a warning the first time you open it. The steps below show what to do.
 - Using Windows? [Get Hush for Windows](https://github.com/armgtech/hush-releases/releases/latest).
 
 ## How to install
